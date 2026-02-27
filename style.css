@@ -1,0 +1,197 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* ================= PAGES ================= */
+
+.page {
+    min-height: 100vh; /* FIX: was height 100vh (video cut ho sakti thi) */
+    width: 100%;
+    display: none;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.active {
+    display: block;
+}
+
+.scroll-page {
+    overflow-y: auto;
+}
+
+.overlay {
+    background: rgba(0, 0, 0, 0.65);
+    color: white;
+    min-height: 100vh; /* FIX */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px;
+}
+
+.long {
+    min-height: 150vh;
+}
+
+h1, h2 {
+    margin-bottom: 20px;
+}
+
+/* ================= BUTTONS ================= */
+
+button {
+    padding: 12px 25px;
+    margin: 15px;
+    border: none;
+    background: gold;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: white;
+    color: black;
+}
+
+/* ================= BACKGROUND IMAGES ================= */
+
+.bg1 { background-image: url('https://images.unsplash.com/photo-1492724441997-5dc865305da7'); }
+.bg2 { background-image: url('https://images.unsplash.com/photo-1526948128573-703ee1aeb6fa'); }
+.bg3 { background-image: url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee'); }
+.bg4 { background-image: url('https://images.unsplash.com/photo-1498050108023-c5249f4df085'); }
+.bg5 { background-image: url('https://images.unsplash.com/photo-1481277542470-605612bd2d61'); }
+.bg6 { background-image: url('https://images.unsplash.com/photo-1478720568477-152d9b164e26'); }
+.bg7 { background-image: url('https://images.unsplash.com/photo-1519389950473-47ba0277781c'); }
+
+/* ================= WELCOME ANIMATION ================= */
+
+.welcome-text {
+    font-size: 40px;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    0% { opacity: 0; transform: scale(0.9); }
+    100% { opacity: 1; transform: scale(1); }
+}
+
+/* ===================================================== */
+/* ================= VIDEO SECTION ===================== */
+/* ===================================================== */
+
+.video-container {
+    display: flex;
+    gap: 60px;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 100px 20px;
+}
+
+/* Video Card */
+.video-card {
+    position: relative;
+    width: 100%;
+    max-width: 1000px;
+    border-radius: 25px;
+    overflow: hidden;
+    background: #000;
+    box-shadow: 0 40px 80px rgba(0, 0, 0, 0.7);
+    transition: transform 0.4s ease;
+}
+
+.video-card:hover {
+    transform: translateY(-8px);
+}
+
+/* KEEP ORIGINAL VIDEO RATIO */
+.video-card video {
+    width: 100%;
+    height: auto;
+    display: block;
+    background: black;
+}
+
+/* ================= CLEAN GLASS CONTROLS ================= */
+
+.controls {
+    position: absolute;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 14px 22px;
+
+    background: rgba(0, 0, 0, 0.55);
+    backdrop-filter: blur(20px);
+    border-radius: 40px;
+}
+
+/* Play Button */
+.play-btn {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: none;
+    font-size: 18px;
+    background: rgba(255,255,255,0.12);
+    color: white;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.play-btn:hover {
+    background: rgba(255,255,255,0.9);
+    color: black;
+    transform: scale(1.08);
+}
+
+/* Progress Bar */
+.progress {
+    flex: 1;
+    appearance: none;
+    height: 5px;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.25);
+    cursor: pointer;
+}
+
+.progress::-webkit-slider-thumb {
+    appearance: none;
+    width: 14px;
+    height: 14px;
+    background: white;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+/* Volume Slider */
+.volume {
+    width: 90px;
+    appearance: none;
+    height: 4px;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.25);
+    cursor: pointer;
+}
+
+.volume::-webkit-slider-thumb {
+    appearance: none;
+    width: 12px;
+    height: 12px;
+    background: white;
+    border-radius: 50%;
+    cursor: pointer;
+}

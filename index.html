@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Priydasharan Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= WELCOME SCREEN ================= -->
+<section id="welcome" class="page bg1 active">
+    <div class="overlay">
+        <h1 class="welcome-text">WELCOME TO MY PORTFOLIO</h1>
+        <button class="glass-btn" onclick="goHome()">Enter →</button>
+    </div>
+</section>
+
+<!-- ================= HOME PAGE ================= -->
+<section id="home" class="page bg2">
+    <div class="overlay">
+        <h1 class="main-heading">PRIYDASHARAN PATAIRIYA</h1>
+        <p class="subtitle">Senior Video Editor | Multilingual Localisation Specialist</p>
+        <button class="glass-btn" onclick="goAbout()">About My Work →</button>
+    </div>
+</section>
+
+<!-- ================= ABOUT PAGE ================= -->
+<section id="about" class="page bg3">
+    <div class="overlay card">
+        <h2 class="section-title">About My Work</h2>
+        <p class="section-text">
+            I specialize in <strong>cinematic storytelling</strong>, <strong>beat-sync editing</strong>,
+            <strong>multilingual adaptation</strong> and <strong>OTT-style post production workflow</strong>.
+        </p>
+
+        <div class="center-btn">
+            <button class="glass-btn" onclick="goProjects()">View Projects →</button>
+        </div>
+    </div>
+</section>
+
+<!-- ================= PROJECT CHOICE PAGE ================= -->
+<section id="projects" class="page bg4">
+    <div class="overlay card">
+        <h2 class="section-title">Select Editing Level</h2>
+        <div class="btn-group">
+            <button class="glass-btn" onclick="goNormal()">Normal Editing</button>
+            <button class="glass-btn" onclick="goHigh()">High Level Editing</button>
+        </div>
+    </div>
+</section>
+
+<!-- ================= NORMAL EDITING PAGE ================= -->
+<section id="normal" class="page bg5 scroll-page">
+    <div class="overlay long card">
+        <h2 class="section-title">Normal Editing Projects</h2>
+        <p class="section-text">Here you will show your edited normal videos...</p>
+
+        <div class="video-container">
+
+            <div class="video-wrapper">
+                <video controls preload="metadata">
+                    <source src="normal/car.mp4" type="video/mp4">
+                </video>
+            </div>
+
+            <div class="video-wrapper">
+                <video controls preload="metadata">
+                    <source src="normal/yt.mp4" type="video/mp4">
+                </video>
+            </div>
+
+            <div class="video-wrapper">
+                <video controls preload="metadata">
+                    <source src="normal/Video-257.mp4" type="video/mp4">
+                </video>
+            </div>
+
+            <div class="video-wrapper">
+                <video controls preload="metadata">
+                    <source src="normal/yt.mp4" type="video/mp4">
+                </video>
+            </div>
+
+        </div>
+
+        <div class="center-btn">
+            <button class="glass-btn" onclick="goHigh()">Next → High Level Editing</button>
+        </div>
+    </div>
+</section>
+
+<!-- ================= HIGH LEVEL EDITING PAGE ================= -->
+<section id="high" class="page bg6 scroll-page">
+    <div class="overlay long card">
+        <h2 class="section-title">High Level Editing Projects</h2>
+
+        <div class="video-container">
+
+            <div class="video-wrapper">
+                <video controls preload="metadata">
+                    <source src="high/1122.mp4" type="video/mp4">
+                </video>
+            </div>
+
+            <div class="video-wrapper">
+                <video controls preload="metadata">
+                    <source src="high/अयि गिरिनन्दिनि नन्दितमेदिनि विश्वविनोदि.mp4" type="video/mp4">
+                </video>
+            </div>
+
+        </div>
+
+        <div class="center-btn">
+            <button class="glass-btn" onclick="goContact()">Next → Contact</button>
+        </div>
+    </div>
+</section>
+
+<!-- ================= CONTACT PAGE ================= -->
+<section id="contact" class="page bg7 scroll-page">
+    <div class="overlay long card">
+        <h2 class="section-title">Contact Me</h2>
+        <p class="section-text">Email: pateriyaratnesh9@gmail.com</p>
+        <p class="section-text">Available for OTT & Remote Projects</p>
+
+        <div class="center-btn">
+            <button class="glass-btn" onclick="goHome()">Back To Home →</button>
+        </div>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
